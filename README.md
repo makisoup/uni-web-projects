@@ -1,5 +1,5 @@
 AMD 104 (2021)_PORTALS
-(link: https://makisoup.github.io/uni-web-projects/)
+[completed website] (https://makisoup.github.io/uni-web-projects/)
 a web design project i created for my college web design coursework. 
 the goal was to showcase a multi-page "portal" mechanism website that was both creative and interactive. 
 built with: hmtl, css, custom graphics/assets found online
