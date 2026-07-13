@@ -1,0 +1,86 @@
+body {
+  background: #eae8d7;
+  background-image: url(img/2\ doors.jpg);
+  background-repeat: no-repeat;
+  background-size: 100% 150vh;
+  font: 200 30px/40px "Estonia", cursive;
+}
+
+.title1 {
+  color: #ff0000;
+  position: fixed;
+  top: 20%;
+  left: 50%;
+  /* bring your own prefixes */
+  transform: translate(-50%, -50%);
+}
+
+.title2 {
+  color: #ffffff;
+  position: fixed;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+span {
+  display: inline-block;
+  margin: 0 3px;
+}
+
+h1 {
+  display: inline-block;
+  margin: 0px 2px 20px 2px;
+}
+
+.title1 h1:nth-of-type(2n) {
+  transform: translateY(6px);
+}
+
+.title2 h1 {
+  transition: transform 0.25s linear;
+}
+
+.title2 h1:hover {
+  transform: translateY(10px);
+}
+
+h3 {
+  color: #c4bec0;
+  margin: 0;
+  font-size: 20px;
+}
+
+.title3 {
+  color: #a8959b;
+  position: fixed;
+  top: 71%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.title3 h1:nth-of-type(2n) {
+  animation: oddbounce 16s infinite;
+}
+
+.title3 h1:nth-of-type(2n + 1) {
+  animation: evenbounce 16s infinite;
+}
+
+@keyframes oddbounce {
+  25% {
+    transform: translateY(4px);
+  }
+  75% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes evenbounce {
+  25% {
+    transform: translateY(-4px);
+  }
+  75% {
+    transform: translateY(4px);
+  }
+}

@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.clearfix:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+body {
+  font-family: "Estonia", cursive;
+  font-size: 18px;
+  background-image: url("img/grey\ pipes.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+h1,
+h2 {
+  color: white;
+}
+
+h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.main-text {
+  text-align: justify;
+  margin-bottom: 20px;
+}
+
+.author-text {
+  font-size: 22px;
+  float: left;
+  margin-top: 30px;
+  margin-left: 10px;
+}
+
+/**this centers the website.
+*/
+
+.container {
+  width: 1140px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.second_line {
+  padding-left: 300px;
+  color: aquamarine;
+}
+.journey_link {
+  padding-left: 800px;
+  color: #000000;
+}
+
+.market {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+.blog-top {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+.blog-post {
+  width: 75%;
+  float: left;
+  padding-right: 30px;
+  padding-left: 30px;
+  position: relative;
+}
+
+.other-posts {
+  width: 25%;
+  float: left;
+}
+
+.author-box {
+  padding-top: 20px;
+  border-top: 1px solid #808080;
+}
+
+.other {
+  margin-bottom: 40px;
+}
+
+.author-box img {
+  height: 125px;
+  width: 125px;
+  border-radius: 50%;
+  float: left;
+}
+
+.blog-post img {
+  height: 150px;
+  width: auto;
+}
+
+#date {
+  position: absolute;
+  top: 10px;
+  right: 30px;
+}
+
+#blog-header {
+  background-color: rgba(248, 22, 248, 0.71);
+}
+.center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;
+}
+
+.image-area {
+  position: justify right;
+  width: 170px; /* you can use % */
+  height: 170px;
+  padding-left: 700px;
+  padding-top: 300px;
+  margin-right: 200px;
+}
+
+.center-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: "Roboto", sans-serif;
+  font-size: 60px;
+}
+.video-area {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;
+}
+.cool_list {
+  list-style-type: none;
+}
